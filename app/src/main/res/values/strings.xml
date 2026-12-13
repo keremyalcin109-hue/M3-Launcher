@@ -1,0 +1,199 @@
+<resources>
+    <string name="app_name">M3 Launcher</string>
+
+    <!-- At a Glance & Home -->
+    <string name="at_a_glance_greeting_morning">Günaydın</string>
+    <string name="at_a_glance_greeting_afternoon">İyi günler</string>
+    <string name="at_a_glance_greeting_evening">İyi akşamlar</string>
+    <string name="at_a_glance_greeting_night">İyi geceler</string>
+    <string name="at_a_glance_battery">Pil %%%1$d</string>
+    <string name="at_a_glance_charging">Şarj oluyor • %%%1$d</string>
+    <string name="at_a_glance_add_note">Hatırlatma veya durum ekle…</string>
+    <string name="at_a_glance_edit_title">Bir Bakışta Notu</string>
+    <string name="at_a_glance_note_hint">Örn. Toplantı 14:30 • Spor çantası</string>
+
+    <!-- Search & App Drawer -->
+    <string name="search_apps_hint">Uygulamalarda veya web\'de ara…</string>
+    <string name="drawer_search_hint">Uygulama ara…</string>
+    <string name="suggested_apps">Önerilenler</string>
+    <string name="all_apps">Tüm Uygulamalar</string>
+    <string name="no_apps_found">\"%1$s\" için uygulama bulunamadı</string>
+    <string name="search_web_action">Web\'de \"%1$s\" ara</string>
+    <string name="open_drawer_cd">Uygulama çekmecesini aç</string>
+    <string name="close_drawer_cd">Uygulama çekmecesini kapat</string>
+    <string name="clear_search_cd">Aramayı temizle</string>
+    <string name="voice_search_cd">Sesli arama</string>
+    <string name="settings_cd">Ana ekran ayarları</string>
+
+    <!-- App Actions -->
+    <string name="action_pin_home">Ana ekrana sabitle</string>
+    <string name="action_unpin_home">Ana ekrandan kaldır</string>
+    <string name="action_pin_dock">Alt çubuğa (Dock) ekle</string>
+    <string name="action_unpin_dock">Alt çubuktan çıkar</string>
+    <string name="action_app_info">Uygulama bilgisi</string>
+    <string name="action_uninstall">Kaldır</string>
+    <string name="action_set_default_launcher">Varsayılan başlatıcı yap</string>
+    <string name="msg_app_launch_error">Bu uygulama başlatılamadı</string>
+    <string name="msg_dock_full">Alt çubuk dolu (en fazla %1$d uygulama)</string>
+    <string name="msg_pinned_home">%1$s ana ekrana sabitlendi</string>
+    <string name="msg_unpinned_home">%1$s ana ekrandan kaldırıldı</string>
+    <string name="msg_pinned_dock">%1$s alt çubuğa eklendi</string>
+    <string name="msg_unpinned_dock">%1$s alt çubuktan çıkarıldı</string>
+
+    <!-- Minus One / Daily Briefing -->
+    <string name="briefing_title">Günlük Özet</string>
+    <string name="briefing_subtitle">Pixel 27 Expressive Alan</string>
+    <string name="briefing_device_status">Cihaz Durumu</string>
+    <string name="briefing_battery_label">Batarya</string>
+    <string name="briefing_storage_label">Depolama</string>
+    <string name="briefing_network_label">Bağlantı</string>
+    <string name="briefing_network_wifi">Wi-Fi Bağlı</string>
+    <string name="briefing_network_cellular">Mobil Veri</string>
+    <string name="briefing_network_offline">Çevrimdışı</string>
+    <string name="briefing_quick_tools">Hızlı Araçlar</string>
+    <string name="briefing_recent_apps">Son Açılanlar</string>
+    <string name="briefing_quick_note">Hızlı Not</string>
+    <string name="tool_wallpaper">Duvar Kağıdı</string>
+    <string name="tool_settings">Ayarlar</string>
+    <string name="tool_wifi_settings">Wi-Fi</string>
+    <string name="tool_display_settings">Ekran</string>
+
+    <!-- Customization & Settings -->
+    <string name="settings_title">Duvar Kağıdı ve Stil</string>
+    <string name="settings_wallpaper_section">Duvar Kağıdı</string>
+    <string name="settings_pick_photo">Galeriden Seç</string>
+    <string name="settings_palette_section">Material You Renk Paleti</string>
+    <string name="settings_dynamic_color">Sistem Dinamik Rengi</string>
+    <string name="settings_theme_mode">Görünüm Modu</string>
+    <string name="theme_system">Sistem</string>
+    <string name="theme_light">Açık</string>
+    <string name="theme_dark">Koyu</string>
+    <string name="settings_icon_style_section">Simge ve Izgara Stili</string>
+    <string name="settings_icon_pack">Simge Paketi</string>
+    <string name="icon_pack_m3_expressive">M3 Expressive</string>
+    <string name="icon_pack_material_you">Material You</string>
+    <string name="icon_pack_system">Sistem</string>
+    <string name="settings_icon_pack_desc">M3 Expressive canlı tonal renk çiftleri sunar; Material You simgeleri tema rengine uyarlar.</string>
+    <string name="settings_icon_shape">Simge Şekli</string>
+    <string name="settings_grid_columns">Ana Ekran Izgarası</string>
+    <string name="settings_show_labels">Ana Ekranda İsimleri Göster</string>
+    <string name="settings_show_briefing">Günlük Özet Sayfası (-1)</string>
+    <string name="settings_default_home_cta">Varsayılan Ana Ekran Olarak Ayarla</string>
+    <string name="settings_replay_onboarding">Başlangıç Tanıtımını Göster</string>
+    <string name="settings_reset_layout">Varsayılan Düzene Sıfırla</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_badge">M3 Expressive • Pixel 27</string>
+    <string name="onboarding_skip">Atla</string>
+    <string name="onboarding_next">İleri</string>
+    <string name="onboarding_back">Geri</string>
+    <string name="onboarding_start">Ana Ekrana Geç</string>
+
+    <string name="onboarding_p1_title">Yeni Ana Ekranına Hoş Geldin</string>
+    <string name="onboarding_p1_desc">Akıcı M3 Expressive animasyonları, Bir Bakışta bilgi kartı ve tamamen sana özel duvar kağıtlarıyla tanış.</string>
+
+    <string name="onboarding_p2_title">Material 3 Expressive Simgeler</string>
+    <string name="onboarding_p2_desc">Canlı Material 3 Expressive tonal renkli yuvarlak simgeleri veya klasik Material You görünümünü seçebilirsin.</string>
+
+    <string name="onboarding_p3_title">Hızlı Hareketler ve Günlük Özet</string>
+    <string name="onboarding_p3_desc">Tek bir kaydırmayla tüm uygulamalarına, canlı cihaz durumuna ve akıllı aramaya ulaş.</string>
+    <string name="onboarding_f_swipe_up_title">Yukarı Kaydır • Uygulama Çekmecesi</string>
+    <string name="onboarding_f_swipe_up_desc">A–Z hızlı indeks, önerilen uygulamalar ve anlık web araması.</string>
+    <string name="onboarding_f_swipe_right_title">Sağa Kaydır • Günlük Özet (-1)</string>
+    <string name="onboarding_f_swipe_right_desc">Pil, depolama, bağlantı durumu, son uygulamalar ve hızlı notlar.</string>
+    <string name="onboarding_f_long_press_title">Basılı Tut • Sabitle ve Özelleştir</string>
+    <string name="onboarding_f_long_press_desc">Uygulamaları ana ekrana ya da Dock\'a sabitle, duvar kağıdını değiştir.</string>
+
+    <string name="onboarding_p4_title">Son Dokunuş: Stilini Seç</string>
+    <string name="onboarding_p4_desc">Başlamadan önce favori duvar kağıdını ve renk paletini belirle.</string>
+
+    <string name="shape_circle">Daire</string>
+    <string name="shape_squircle">Yuvarlak Kare</string>
+    <string name="shape_pebble">Çakıl Taşı</string>
+    <string name="shape_teardrop">Damla</string>
+
+    <string name="wallpaper_bloom">Bloom (Mavi Dalga)</string>
+    <string name="wallpaper_dusk">Dusk (Terracotta)</string>
+    <string name="wallpaper_aurora">M3 Aurora Gradyan</string>
+    <string name="wallpaper_sage">Adaçayı Katman</string>
+    <string name="wallpaper_custom">Özel Fotoğraf</string>
+
+    <string name="palette_pixel_blue">Pixel Mavisi</string>
+    <string name="palette_sage_mint">Adaçayı</string>
+    <string name="palette_terracotta">Terracotta</string>
+    <string name="palette_lavender">Lavanta</string>
+    <string name="palette_amber">Amber Altın</string>
+
+    <string name="action_save">Kaydet</string>
+    <string name="action_cancel">Vazgeç</string>
+    <string name="action_close">Kapat</string>
+    <string name="empty_home_hint">Uygulama çekmecesinden uygulamalara basılı tutarak buraya sabitleyebilirsiniz.</string>
+
+    <!-- Lock Screen -->
+    <string name="lock_screen_cd">Ekranı kilitle</string>
+    <string name="lock_swipe_hint">Kilidi açmak için yukarı kaydırın</string>
+    <string name="lock_pin_prompt">4 haneli PIN kodunu girin</string>
+    <string name="lock_pin_wrong">Yanlış PIN, tekrar deneyin</string>
+    <string name="lock_flashlight_cd">El feneri</string>
+    <string name="lock_camera_cd">Kamera</string>
+    <string name="lock_unlock_cd">Kilidi aç</string>
+    <string name="lock_backspace_cd">Sil</string>
+    <string name="lock_flashlight_unavailable">Bu cihazda el feneri kullanılamıyor</string>
+    <string name="lock_camera_unavailable">Kamera uygulaması açılamadı</string>
+    <string name="tool_lock_screen">Kilitle</string>
+
+    <string name="settings_lock_section">Kilit Ekranı (Pixel 27)</string>
+    <string name="settings_lock_now">Şimdi Kilit Ekranını Aç</string>
+    <string name="settings_lock_on_launch">Başlatıcı Açılışında Kilit Ekranı</string>
+    <string name="settings_lock_clock_style">Kilit Saati Stili</string>
+    <string name="lock_clock_stacked">Büyük Katmanlı</string>
+    <string name="lock_clock_classic">Klasik</string>
+    <string name="lock_clock_pill">M3 Hap</string>
+    <string name="settings_lock_pin_set">4 Haneli PIN Ayarla</string>
+    <string name="settings_lock_pin_change">PIN Kodunu Değiştir</string>
+    <string name="settings_lock_pin_clear">PIN Korumasını Kaldır</string>
+    <string name="settings_lock_pin_dialog_title">Kilit Ekranı PIN Kodu</string>
+    <string name="settings_lock_pin_dialog_hint">4 haneli rakam girin</string>
+    <string name="msg_pin_saved">Kilit PIN kodu kaydedildi</string>
+    <string name="msg_pin_cleared">PIN koruması kaldırıldı</string>
+
+    <!-- Extended Customization -->
+    <string name="settings_tab_all">Tümü</string>
+    <string name="settings_tab_appearance">Görünüm</string>
+    <string name="settings_tab_icons">Simgeler</string>
+    <string name="settings_tab_home">Ana Ekran</string>
+    <string name="settings_tab_lock">Kilit</string>
+
+    <string name="settings_wallpaper_dim">Duvar Kağıdı Karartması: %%%1$d</string>
+    <string name="wallpaper_concentric">M3 Halkalar</string>
+    <string name="wallpaper_terrace">Katmanlı Tepe</string>
+    <string name="palette_ocean_teal">Okyanus Turkuazı</string>
+    <string name="palette_rose_berry">Kızılcık</string>
+
+    <string name="shape_rounded_square">Yuvarlatılmış Kare</string>
+    <string name="settings_icon_size">Simge Boyutu</string>
+    <string name="icon_size_compact">Küçük</string>
+    <string name="icon_size_medium">Orta</string>
+    <string name="icon_size_large">Büyük</string>
+
+    <string name="settings_home_section">Ana Ekran, Dock ve Hareketler</string>
+    <string name="settings_show_search_bar">Alt Arama Çubuğunu Göster</string>
+    <string name="settings_show_dock_bg">Dock Hap Arka Planı</string>
+    <string name="settings_show_drawer_labels">Çekmecede İsimleri Göster</string>
+    <string name="settings_show_suggested_apps">Önerilen Uygulamalar Kartı</string>
+    <string name="settings_show_greeting">Bir Bakışta Karşılama Metni</string>
+    <string name="settings_24h_clock">24 Saat Formatı</string>
+    <string name="settings_lock_status_chips">Kilit Ekranında Pil ve Not</string>
+
+    <string name="settings_double_tap">Ana Ekrana Çift Dokunuş</string>
+    <string name="double_tap_lock">Ekranı Kilitle</string>
+    <string name="double_tap_drawer">Çekmeceyi Aç</string>
+    <string name="double_tap_settings">Ayarları Aç</string>
+    <string name="double_tap_none">Yok</string>
+
+    <string name="action_hide_app">Çekmeceden gizle</string>
+    <string name="msg_app_hidden">%1$s uygulama çekmecesinden gizlendi</string>
+    <string name="settings_hidden_apps_count">Gizlenen Uygulamalar (%1$d)</string>
+    <string name="settings_unhide_all">Tümünü Göster</string>
+    <string name="msg_unhidden_all">Gizlenen tüm uygulamalar tekrar görünür yapıldı</string>
+</resources>

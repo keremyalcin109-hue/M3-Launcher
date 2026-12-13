@@ -1,0 +1,6 @@
+{
+  "name": "M3 Launcher",
+  "description": "Pixel Launcher 27 esintili, Material 3 Expressive tasarım diline sahip modern Android ana ekran başlatıcısı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
